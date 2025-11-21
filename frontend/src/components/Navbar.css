@@ -1,0 +1,135 @@
+.navbar {
+  background: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  padding: 0 20px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 70px;
+  gap: 30px;
+}
+
+.navbar-brand {
+  font-size: 20px;
+  font-weight: bold;
+  color: #667eea;
+  text-decoration: none;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.navbar-menu {
+  display: flex;
+  gap: 25px;
+  flex: 1;
+  justify-content: center;
+}
+
+.navbar-menu a {
+  text-decoration: none;
+  color: #666;
+  font-weight: 500;
+  padding: 8px 18px;
+  border-radius: 6px;
+  transition: all 0.3s;
+  white-space: nowrap;
+}
+
+.navbar-menu a:hover,
+.navbar-menu a.active {
+  background: #667eea;
+  color: white;
+}
+
+.navbar-user {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-shrink: 0;
+}
+
+.navbar-user span:first-child {
+  white-space: nowrap;
+}
+
+.badge-admin {
+  background: #667eea;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.btn-logout {
+  background: #dc3545;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.3s;
+}
+
+.btn-logout:hover {
+  background: #c82333;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1400px) {
+  .navbar-container {
+    max-width: 100%;
+    padding: 0 20px;
+  }
+  
+  .navbar-menu {
+    gap: 20px;
+  }
+  
+  .navbar-menu a {
+    padding: 8px 14px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .navbar-menu {
+    gap: 15px;
+  }
+  
+  .navbar-menu a {
+    padding: 8px 12px;
+    font-size: 13px;
+  }
+  
+  .navbar-user {
+    gap: 10px;
+  }
+  
+  .navbar-brand {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .navbar-menu {
+    gap: 10px;
+  }
+  
+  .navbar-menu a {
+    padding: 6px 10px;
+    font-size: 12px;
+  }
+}
+
+
+
